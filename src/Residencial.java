@@ -7,7 +7,6 @@ public class Residencial extends Imovel {
     private int qtdQuartos;
     private int qtdBanheiros;
     private int qtdVagasGaragem;
-    private String descCompleta;
 
     public Residencial(String tituloImovel, String endereco, double valorAluguel, Double areaTotal,
                        TiposResidenciais tipoImovel, int qtdQuartos, int qtdBanheiros, int qtdVagasGaragem, String descCompleta) {
@@ -16,7 +15,6 @@ public class Residencial extends Imovel {
         this.qtdQuartos = qtdQuartos;
         this.qtdBanheiros = qtdBanheiros;
         this.qtdVagasGaragem = qtdVagasGaragem;
-        this.descCompleta = descCompleta;
     }
     public Residencial(String tituloImovel, String endereco, double valorAluguel,
                        TiposResidenciais tipoImovel, int qtdQuartos, int qtdBanheiros, int qtdVagasGaragem, String descCompleta) {

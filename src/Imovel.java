@@ -1,11 +1,12 @@
 public abstract class Imovel {
     private static int proximoCodigo = 1;
     private final int codigo;
+    private boolean disponivel = true;
     private String tituloImovel;
     private String endereco;
     private Double areaTotal;
     private double valorAluguel;
-    private boolean disponivel = true;
+    private String descCompleta;
 
     protected Imovel(String tituloImovel, String endereco, double valorAluguel, Double areaTotal){
         this.codigo = proximoCodigo++;
@@ -58,5 +59,11 @@ public abstract class Imovel {
     }
     public void setDisponivel(){
         this.disponivel = true;
+    }
+    public String getDescCompleta() {
+        return descCompleta;
+    }
+    public void setDescCompleta(String descCompleta) {
+        this.descCompleta = descCompleta;
     }
 }
