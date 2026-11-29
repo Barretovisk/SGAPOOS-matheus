@@ -1,5 +1,5 @@
 public class Residencial extends Imovel {
-    private enum TiposResidenciais{
+    public enum TiposResidenciais{
         APARTAMENTO, CASA, KITNET;
     }
 

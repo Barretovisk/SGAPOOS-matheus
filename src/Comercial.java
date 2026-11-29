@@ -1,5 +1,5 @@
 public class Comercial extends Imovel{
-    private enum TiposComerciais {
+    public enum TiposComerciais {
         LOJA, SALA, GALPAO;
     }
 
@@ -18,5 +18,25 @@ public class Comercial extends Imovel{
                      TiposComerciais tipoImovel, int qtdBanheiros, int vagasEstacionamento) {
         this(tituloImovel, endereco, valorAluguel, null,
                 tipoImovel, qtdBanheiros, vagasEstacionamento);
+    }
+
+    public TiposComerciais getTipoImovel() {
+        return tipoImovel;
+    }
+    public void setTipoImovel(TiposComerciais tipoImovel) {
+        this.tipoImovel = tipoImovel;
+    }
+    public int getQtdBanheiros() {
+        return qtdBanheiros;
+    }
+    public void setQtdBanheiros(int qtdBanheiros) {
+        this.qtdBanheiros = qtdBanheiros;
+    }
+    public int getVagasEstacionamento() {
+        return vagasEstacionamento;
+
+    }
+    public void setVagasEstacionamento(int vagasEstacionamento) {
+        this.vagasEstacionamento = vagasEstacionamento;
     }
 }
