@@ -9,17 +9,26 @@ public class Residencial extends Imovel {
     private int qtdVagasGaragem;
 
     public Residencial(String tituloImovel, String endereco, double valorAluguel, Double areaTotal,
-                       TiposResidenciais tipoImovel, int qtdQuartos, int qtdBanheiros, int qtdVagasGaragem, String descCompleta) {
-        super(tituloImovel, endereco, valorAluguel, areaTotal);
+                       String descCompleta, Proprietario proprietario,
+                       TiposResidenciais tipoImovel, int qtdQuartos, int qtdBanheiros, int qtdVagasGaragem) {
+        super(tituloImovel, endereco, valorAluguel, areaTotal,  descCompleta, proprietario);
         this.tipoImovel = tipoImovel;
         this.qtdQuartos = qtdQuartos;
         this.qtdBanheiros = qtdBanheiros;
         this.qtdVagasGaragem = qtdVagasGaragem;
     }
     public Residencial(String tituloImovel, String endereco, double valorAluguel,
-                       TiposResidenciais tipoImovel, int qtdQuartos, int qtdBanheiros, int qtdVagasGaragem, String descCompleta) {
+                       String descCompleta, Proprietario proprietario,
+                       TiposResidenciais tipoImovel, int qtdQuartos, int qtdBanheiros, int qtdVagasGaragem) {
         this(tituloImovel, endereco, valorAluguel, null,
-                tipoImovel, qtdQuartos, qtdBanheiros, qtdVagasGaragem, descCompleta);
+                descCompleta, proprietario,
+                tipoImovel, qtdQuartos, qtdBanheiros, qtdVagasGaragem);
+    }
+    public Residencial(String tituloImovel, String endereco, double valorAluguel,
+                       Proprietario proprietario,
+                       TiposResidenciais tipoImovel, int qtdQuartos, int qtdBanheiros, int qtdVagasGaragem) {
+        this(tituloImovel, endereco, valorAluguel, null, null,
+                proprietario, tipoImovel, qtdQuartos, qtdBanheiros, qtdVagasGaragem);
     }
 
     public TiposResidenciais getTipoImovel() {
@@ -42,6 +51,9 @@ public class Residencial extends Imovel {
     }
     public int getQtdVagasGaragem() {
         return qtdVagasGaragem;
+    }
+    public int setQtdVagasGaragem(int qtdVagas) {
+        this.qtdVagasGaragem = qtdVagas;
     }
 
 }

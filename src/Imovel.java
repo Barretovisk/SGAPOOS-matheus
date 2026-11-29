@@ -7,20 +7,33 @@ public abstract class Imovel {
     private Double areaTotal;
     private double valorAluguel;
     private String descCompleta;
+    private Proprietario proprietario;
 
-    protected Imovel(String tituloImovel, String endereco, double valorAluguel, Double areaTotal){
+    protected Imovel(String tituloImovel, String endereco, double valorAluguel, Double areaTotal,
+                     String descCompleta, Proprietario proprietario){
         this.codigo = proximoCodigo++;
         this.tituloImovel = tituloImovel;
         this.endereco = endereco;
-        this.areaTotal = areaTotal;
         this.valorAluguel = valorAluguel;
+        this.areaTotal = areaTotal;
+        this.descCompleta = descCompleta;
+        this.proprietario = proprietario;
     }
-    protected Imovel(String tituloImovel, String endereco, double valorAluguel){
-        this(tituloImovel, endereco, valorAluguel, null);
+    protected Imovel(String tituloImovel, String endereco, double valorAluguel,
+                     String descCompleta, Proprietario proprietario){
+        this(tituloImovel, endereco, valorAluguel, null,
+                descCompleta, proprietario);
     }
 
     public int getCodigo(){
         return codigo;
+    }
+
+    public Proprietario getProprietario(){
+        return proprietario;
+    }
+    public void setProprietario(Proprietario proprietario){
+        this.proprietario = proprietario;
     }
 
     public String getTituloImovel() {
@@ -60,6 +73,7 @@ public abstract class Imovel {
     public void setDisponivel(){
         this.disponivel = true;
     }
+
     public String getDescCompleta() {
         return descCompleta;
     }

@@ -8,16 +8,25 @@ public class Comercial extends Imovel{
     private int vagasEstacionamento;
 
     public Comercial(String tituloImovel, String endereco, double valorAluguel, Double areaTotal,
+                     String descCompleta, Proprietario proprietario,
                      TiposComerciais tipoImovel, int qtdBanheiros, int vagasEstacionamento) {
-        super(tituloImovel, endereco, valorAluguel, areaTotal);
+        super(tituloImovel, endereco, valorAluguel, areaTotal,  descCompleta, proprietario);
         this.tipoImovel = tipoImovel;
         this.qtdBanheiros = qtdBanheiros;
         this.vagasEstacionamento = vagasEstacionamento;
     }
     public Comercial(String tituloImovel, String endereco, double valorAluguel,
+                     String descCompleta, Proprietario proprietario,
                      TiposComerciais tipoImovel, int qtdBanheiros, int vagasEstacionamento) {
         this(tituloImovel, endereco, valorAluguel, null,
+                descCompleta, proprietario,
                 tipoImovel, qtdBanheiros, vagasEstacionamento);
+    }
+    public Comercial(String tituloImovel, String endereco, double valorAluguel,
+                     Proprietario proprietario,
+                     TiposComerciais tipoImovel, int qtdBanheiros, int vagasEstacionamento){
+        this(tituloImovel, endereco, valorAluguel, null, null,
+                proprietario, tipoImovel, qtdBanheiros, vagasEstacionamento);
     }
 
     public TiposComerciais getTipoImovel() {
