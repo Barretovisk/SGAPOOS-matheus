@@ -11,4 +11,18 @@ public class Inquilino extends Pessoa {
     public Inquilino(String nome, String cpf, String telefone){
         this(nome, cpf, telefone, null, null);
     }
+
+    public Double getRendaMensal(){
+        return rendaMensal;
+    }
+    public void setRendaMensal(Double rendaMensal){
+        this.rendaMensal = rendaMensal;
+    }
+    public Boolean getNomeLimpo(){
+        return nomeLimpo;
+    }
+    public void setNomeLimpo(Boolean nomeLimpo){
+        this.nomeLimpo = nomeLimpo;
+    }
+
 }

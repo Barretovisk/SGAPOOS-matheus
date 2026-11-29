@@ -3,7 +3,7 @@ public abstract class Pessoa {
     private final String cpf;
     private String telefone;
 
-    public Pessoa(String nome, String cpf, String telefone) {
+    protected Pessoa(String nome, String cpf, String telefone) {
         setNome(nome);
         this.cpf = cpf;
         this.telefone = telefone;
