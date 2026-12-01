@@ -1,8 +1,8 @@
 import java.time.LocalDate;
 
-public class Pagamento {
+public class Pagamento_1 {
 
-    private final int numeroParcela;
+    private final int numParcela;
     private LocalDate vencimento;
     private double valorAluguel;
     private LocalDate dataPagamento;
@@ -12,11 +12,11 @@ public class Pagamento {
     private boolean pago;
     private boolean repassado;
 
-    public Pagamento(int numeroParcela, LocalDate vencimento, double valorAluguel) {
-        if (numeroParcela <= 0) {
+    public Pagamento_1(int numParcela, LocalDate vencimento, double valorAluguel) {
+        if (numParcela <= 0) {
             throw new IllegalArgumentException("O número da parcela deve ser maior que zero");
         }
-        this.numeroParcela = numeroParcela;
+        this.numParcela = numParcela;
         setVencimento(vencimento);
         setValorAluguel(valorAluguel);
         this.valorMulta = 0;
@@ -85,7 +85,7 @@ public class Pagamento {
     }
 
     public int getNumeroParcela() {
-        return numeroParcela;
+        return numParcela;
     }
 
     public LocalDate getVencimento() {
@@ -146,7 +146,7 @@ public class Pagamento {
         } else {
             situacao = "Em aberto";
         }
-        return "Parcela " + this.numeroParcela + " | Vencimento: " + this.vencimento + " | " + situacao
+        return "Parcela " + this.numParcela + " | Vencimento: " + this.vencimento + " | " + situacao
                 + " | Aluguel: R$ " + this.valorAluguel
                 + " | Multa: R$ " + this.valorMulta
                 + " | Juros: R$ " + this.valorJuros
